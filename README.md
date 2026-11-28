@@ -1,2 +1,2 @@
-# Website for a prototype of personal project\
+# Personal Portfolio
 - Commercial rights reserved 
